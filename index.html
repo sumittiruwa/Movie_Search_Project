@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineSearch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="hero">
+    <div class="logo">
+      <div class="logo-icon">🎬</div>
+      <span class="logo-text">CineSearch</span>
+    </div>
+    <h1>Discover Films</h1>
+    <p class="tagline">Millions of movies, series & more</p>
+
+    <div class="search-wrap">
+      <input class="search-box" id="searchInput" placeholder="Search movies, series, episodes…" autocomplete="off">
+      <button class="search-btn" id="searchBtn">Search</button>
+    </div>
+
+    <div class="filters">
+      <button class="filter-chip active" data-type="all">All</button>
+      <button class="filter-chip" data-type="movie">Movies</button>
+      <button class="filter-chip" data-type="series">Series</button>
+      <button class="filter-chip" data-type="episode">Episodes</button>
+    </div>
+  </div>
+
+  <div class="main">
+    <div id="output">
+      <div class="state-msg">
+        <span class="state-icon">🍿</span>
+        <h3>Start your search</h3>
+        <p>Type a movie or series name above</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modalOverlay" class="modal-overlay hidden">
+    <div class="modal-wrap">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal" id="modalBox">
+        <div id="modalContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
